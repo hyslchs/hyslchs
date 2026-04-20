@@ -14,3 +14,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## who am i
+- Studying at the [FJU Department of Library and Information Science](https://web.lins.fju.edu.tw/chi/), and currently learning:
+    - Library and Information Science
+    - Data Analysis
+    - NLP
+- Interests
+  - ACG: Games (80%), Anime (15%), Comics (5%)
+  - Music: Orchestra, Seishun Punk, and more
+ 
+## 
+
+
