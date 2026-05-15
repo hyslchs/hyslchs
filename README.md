@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="https://github.com/hyslchs/hyslchs/blob/main/index_image.jpg?raw=true" width="400" />
+</p>
 
 Hi, I'm Six Huang 👋
 
@@ -35,7 +37,7 @@ I have been involved in several student and civic-tech communities, including:
 - SITCON Camp 2025 — Editorial Team Member
 - SITCON 2026 — Editorial Team Member & Marketing Team Member
 - SITCON Camp 2026 — Editorial Team Member
-- g0v summit 2026 — Community Promotion Team Member
+- g0v summit 2026 — SNS Team Member
 
 Through these experiences, I've been learning how to communicate technical ideas clearly, support community events, and help more people participate in technology-related discussions.
 
