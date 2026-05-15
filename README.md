@@ -1,29 +1,51 @@
-## Hi there 👋
-
-<!--
-**hyslchs/hyslchs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-## who am i
-- Studying at the [FJU Department of Library and Information Science](https://web.lins.fju.edu.tw/chi/), and currently learning:
-    - Library and Information Science
-    - Data Analysis
-    - NLP
-- Interests
-  - ACG: Games (80%), Anime (15%), Comics (5%)
-  - Music: Orchestra, Seishun Punk, and more
- 
-## 
 
 
+Hi, I'm Six Huang 👋
+
+I'm currently studying **Library and Information Science at Fu Jen Catholic University**, with a growing focus on **Natural Language Processing, Data Analysis, Machine Learning, and Information Retrieval**.
+
+I enjoy exploring how technology can help people discover, organize, and understand information better — from book recommendation systems and semantic search, to data-driven analysis and AI-assisted tools.
+
+## 🔍 What I'm learning and building
+
+- Library and Information Science
+- Natural Language Processing
+- Data Analysis
+- Machine Learning
+- Information Retrieval
+- AI-assisted system design
+
+## 🛠️ Interests
+
+I'm especially interested in projects that connect **information science and technology**, such as:
+
+- Semantic book recommendation systems
+- Vector search and embedding-based retrieval
+- Data analysis for libraries, communities, and public-interest projects
+- AI tools that make complex information easier to access and understand
+- Open-source and community-driven technology
+
+## 🌱 Community
+
+I have been involved in several student and civic-tech communities, including:
+
+- SITCON 2024 — Editorial Team Member
+- SITCON Camp 2024 — Editorial Team Lead
+- SITCON 2025 — Editorial Team Lead
+- SITCON Camp 2025 — Editorial Team Member
+- SITCON 2026 — Editorial Team Member & Marketing Team Member
+- SITCON Camp 2026 — Editorial Team Member
+- g0v summit 2026 — Community Promotion Team Member
+
+Through these experiences, I've been learning how to communicate technical ideas clearly, support community events, and help more people participate in technology-related discussions.
+
+## 🎮 Outside of code
+
+I like rhythm games, music, anime, concerts, and cute things.
+
+A large part of my curiosity comes from ACG culture and online communities — they are also one of the reasons I care about open, creative, and participatory technology communities.
+
+## 📫 Contact
+
+- Email: hyslchs@gmail.com
+- Blog: https://www.sixhuang.com
